@@ -1,7 +1,7 @@
 {
-  "name": "wenjie-plugins",
+  "name": "wenjie-open-plugin",
   "interface": {
-    "displayName": "Wenjie Plugins"
+    "displayName": "Wenjie Open Plugin"
   },
   "plugins": [
     {

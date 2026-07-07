@@ -5,8 +5,8 @@
   "author": {
     "name": "Wenjie"
   },
-  "homepage": "https://github.com/starsight/wenjie-plugins",
-  "repository": "https://github.com/starsight/wenjie-plugins",
+  "homepage": "https://github.com/starsight/wenjie-open-plugin",
+  "repository": "https://github.com/starsight/wenjie-open-plugin",
   "license": "MIT",
   "keywords": [
     "obsidian",

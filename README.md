@@ -1,4 +1,4 @@
-# Wenjie Plugins
+# Wenjie Open Plugin
 
 Shared Codex plugin marketplace for Wenjie's reusable workflows.
 
@@ -12,7 +12,7 @@ Shared Codex plugin marketplace for Wenjie's reusable workflows.
 Clone this repository, then add the repository root as a Codex plugin marketplace:
 
 ```bash
-codex plugin marketplace add /path/to/wenjie-plugins
+codex plugin marketplace add /path/to/wenjie-open-plugin
 ```
 
 After adding the marketplace, install `obsidian-workflows` from the Codex app.
