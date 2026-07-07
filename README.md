@@ -20,7 +20,9 @@ After adding the marketplace, install `obsidian-workflows` from the Codex app.
 ## Layout
 
 ```text
-marketplace.json
+.agents/
+  plugins/
+    marketplace.json
 plugins/
   obsidian-workflows/
     .codex-plugin/
