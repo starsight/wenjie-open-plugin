@@ -1,0 +1,4 @@
+interface:
+  display_name: "Flomo Obsidian Mirror"
+  short_description: "Mirror flomo exports into Obsidian for backup and search."
+  default_prompt: "Import a flomo export into my Obsidian vault."

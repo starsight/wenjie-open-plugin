@@ -1,0 +1,33 @@
+{
+  "name": "obsidian-workflows",
+  "version": "0.1.0",
+  "description": "Codex workflows for maintaining Wenjie's Obsidian vault mirrors.",
+  "author": {
+    "name": "Wenjie"
+  },
+  "homepage": "https://github.com/starsight/wenjie-plugins",
+  "repository": "https://github.com/starsight/wenjie-plugins",
+  "license": "MIT",
+  "keywords": [
+    "obsidian",
+    "flomo",
+    "codex",
+    "notes"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Obsidian Workflows",
+    "shortDescription": "Maintain Obsidian mirror workflows with Codex.",
+    "longDescription": "Reusable Codex skills for importing and maintaining mirror-style note workflows in Wenjie's Obsidian vault.",
+    "developerName": "Wenjie",
+    "category": "Productivity",
+    "capabilities": [
+      "Write",
+      "Analysis"
+    ],
+    "defaultPrompt": [
+      "Import my flomo export into Obsidian.",
+      "Review the flomo mirror import state."
+    ]
+  }
+}

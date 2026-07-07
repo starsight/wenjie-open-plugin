@@ -1,0 +1,20 @@
+{
+  "name": "wenjie-plugins",
+  "interface": {
+    "displayName": "Wenjie Plugins"
+  },
+  "plugins": [
+    {
+      "name": "obsidian-workflows",
+      "source": {
+        "source": "local",
+        "path": "./plugins/obsidian-workflows"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
